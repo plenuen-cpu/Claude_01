@@ -43,7 +43,7 @@ class LutRenderer(private val ctx: Context) : GLSurfaceView.Renderer {
 
     fun setImage(bmp: Bitmap) { pendingBitmap = bmp }
     fun setLut(lut: CubeLUT?) { pendingLut = lut; lutDirty = true; hasLut = lut != null }
-    fun setParams(p: AdjustParams) { params = p }
+    fun applyParams(p: AdjustParams) { params = p }
 
     override fun onSurfaceCreated(gl: GL10?, cfg: EGLConfig?) {
         GLES30.glClearColor(0.05f, 0.05f, 0.05f, 1f)
