@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tvBrand"
+    android:layout_width="wrap_content"
+    android:layout_height="42dp"
+    android:gravity="center"
+    android:paddingStart="13dp"
+    android:paddingEnd="13dp"
+    android:textSize="9sp"
+    android:letterSpacing="0.12"
+    android:textAllCaps="true"
+    android:textColor="@color/sel_brand"
+    android:background="@drawable/bg_brand_tab"/>

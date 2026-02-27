@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LUT Cam</string>
+    <string name="btn_open">OPEN</string>
+    <string name="btn_save">SAVE</string>
+    <string name="btn_compare">COMPARE</string>
+    <string name="btn_preview">PREVIEW</string>
+    <string name="btn_adjust">ADJUST</string>
+    <string name="btn_import">+ IMPORT</string>
+    <string name="btn_reset">RESET</string>
+    <string name="tap_to_open">TAP TO OPEN IMAGE</string>
+    <string name="processing">PROCESSING…</string>
+    <string name="my_luts_label">MY LUTs (.cube)</string>
+    <string name="saved">Saved to Gallery ✓</string>
+    <string name="save_failed">Save failed</string>
+    <string name="permission_denied">Permission required</string>
+    <string name="lut_imported">LUT imported ✓</string>
+    <string name="lut_wrong_format">.cube files only</string>
+    <string name="delete_lut_title">Delete LUT</string>
+    <string name="delete_lut_msg">Delete "%s"?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="adj_title">ADJUSTMENTS</string>
+    <string name="adj_lut_int">LUT INTENSITY</string>
+    <string name="adj_exposure">EXPOSURE</string>
+    <string name="adj_temperature">TEMPERATURE</string>
+    <string name="adj_brightness">BRIGHTNESS</string>
+    <string name="adj_saturation">SATURATION</string>
+    <string name="adj_contrast">CONTRAST</string>
+    <string name="adj_grain">FILM GRAIN</string>
+    <string name="adj_chromatic">CHROMATIC ABERRATION</string>
+</resources>

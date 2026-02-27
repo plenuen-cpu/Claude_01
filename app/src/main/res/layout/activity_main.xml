@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0C0C0C">
+
+    <!-- ── Top Bar ── -->
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="10dp"
+        android:background="#0C0C0C"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="LUT CAM"
+            android:textColor="#E8FF47"
+            android:textSize="17sp"
+            android:letterSpacing="0.18"
+            android:fontFamily="sans-serif-condensed-medium"/>
+
+        <TextView android:id="@+id/btnCompare"
+            android:layout_width="wrap_content" android:layout_height="30dp"
+            android:text="@string/btn_compare" android:textColor="#CCCCCC"
+            android:textSize="10sp" android:letterSpacing="0.08"
+            android:gravity="center" android:paddingStart="10dp" android:paddingEnd="10dp"
+            android:background="@drawable/bg_btn" android:visibility="gone"/>
+
+        <View android:layout_width="5dp" android:layout_height="1dp"/>
+
+        <TextView android:id="@+id/btnAdjust"
+            android:layout_width="wrap_content" android:layout_height="30dp"
+            android:text="@string/btn_adjust" android:textColor="#CCCCCC"
+            android:textSize="10sp" android:letterSpacing="0.08"
+            android:gravity="center" android:paddingStart="10dp" android:paddingEnd="10dp"
+            android:background="@drawable/bg_btn" android:visibility="gone"/>
+
+        <View android:layout_width="5dp" android:layout_height="1dp"/>
+
+        <TextView android:id="@+id/btnSave"
+            android:layout_width="wrap_content" android:layout_height="30dp"
+            android:text="@string/btn_save" android:textColor="#000000"
+            android:textSize="10sp" android:letterSpacing="0.08"
+            android:gravity="center" android:paddingStart="12dp" android:paddingEnd="12dp"
+            android:background="@drawable/bg_btn_accent" android:visibility="gone"/>
+
+        <View android:layout_width="6dp" android:layout_height="1dp"/>
+
+        <TextView android:id="@+id/btnOpen"
+            android:layout_width="wrap_content" android:layout_height="30dp"
+            android:text="@string/btn_open" android:textColor="#CCCCCC"
+            android:textSize="10sp" android:letterSpacing="0.08"
+            android:gravity="center" android:paddingStart="10dp" android:paddingEnd="10dp"
+            android:background="@drawable/bg_btn"/>
+
+    </LinearLayout>
+
+    <View android:id="@+id/divTop"
+        android:layout_width="match_parent" android:layout_height="1dp"
+        android:background="#222222"
+        app:layout_constraintTop_toBottomOf="@id/topBar"/>
+
+    <!-- ── GL Canvas ── -->
+    <android.opengl.GLSurfaceView
+        android:id="@+id/glView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/divTop"
+        app:layout_constraintBottom_toTopOf="@id/bottomPanel"/>
+
+    <!-- ── Placeholder ── -->
+    <LinearLayout
+        android:id="@+id/placeholder"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center"
+        android:clickable="true" android:focusable="true"
+        app:layout_constraintTop_toBottomOf="@id/divTop"
+        app:layout_constraintBottom_toTopOf="@id/bottomPanel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="◈" android:textColor="#333333" android:textSize="56sp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/tap_to_open" android:textColor="#333333"
+            android:textSize="11sp" android:letterSpacing="0.14" android:layout_marginTop="14dp"/>
+    </LinearLayout>
+
+    <!-- ── Loading overlay ── -->
+    <TextView android:id="@+id/loading"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/processing" android:textColor="#E8FF47"
+        android:textSize="11sp" android:letterSpacing="0.2"
+        android:background="#CC000000" android:padding="18dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/divTop"
+        app:layout_constraintBottom_toTopOf="@id/bottomPanel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- ── Bottom Panel ── -->
+    <LinearLayout
+        android:id="@+id/bottomPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#141414"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!-- Brand tabs -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvBrands"
+            android:layout_width="match_parent" android:layout_height="42dp"
+            android:orientation="horizontal" android:clipToPadding="false"
+            android:paddingStart="6dp" android:paddingEnd="6dp"/>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#222222"/>
+
+        <!-- Import row -->
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="34dp"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingStart="14dp" android:paddingEnd="12dp">
+
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="@string/my_luts_label"
+                android:textColor="#444444" android:textSize="9sp" android:letterSpacing="0.1"/>
+
+            <TextView android:id="@+id/btnImportLut"
+                android:layout_width="wrap_content" android:layout_height="24dp"
+                android:text="@string/btn_import" android:textColor="#666666"
+                android:textSize="9sp" android:gravity="center"
+                android:paddingStart="10dp" android:paddingEnd="10dp"
+                android:background="@drawable/bg_btn_small"/>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#222222"/>
+
+        <!-- LUT list -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvLuts"
+            android:layout_width="match_parent" android:layout_height="82dp"
+            android:orientation="horizontal" android:clipToPadding="false"
+            android:paddingStart="6dp" android:paddingEnd="6dp"
+            android:paddingTop="6dp" android:paddingBottom="6dp"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

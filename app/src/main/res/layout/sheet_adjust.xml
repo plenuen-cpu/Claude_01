@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#181818"
+    android:paddingBottom="28dp">
+
+    <!-- Handle -->
+    <View android:layout_width="32dp" android:layout_height="3dp"
+        android:layout_gravity="center_horizontal" android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp" android:background="#3A3A3A"/>
+
+    <!-- Title row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="18dp" android:paddingEnd="14dp" android:paddingBottom="10dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="@string/adj_title"
+            android:textColor="#E8FF47" android:textSize="12sp" android:letterSpacing="0.15"/>
+        <TextView android:id="@+id/btnReset"
+            android:layout_width="wrap_content" android:layout_height="28dp"
+            android:text="@string/btn_reset" android:textColor="#666666"
+            android:textSize="9sp" android:gravity="center"
+            android:paddingStart="12dp" android:paddingEnd="12dp"
+            android:background="@drawable/bg_btn_small"/>
+    </LinearLayout>
+
+    <!-- ── LUT Intensity ── -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="2dp">
+        <TextView android:id="@+id/tvLabelLutInt" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="@string/adj_lut_int" android:textColor="#888888" android:textSize="10sp"/>
+        <TextView android:id="@+id/tvValLutInt" android:layout_width="48dp"
+            android:layout_height="wrap_content" android:textColor="#E8FF47"
+            android:textSize="10sp" android:gravity="end" android:text="+1.00"/>
+    </LinearLayout>
+    <com.google.android.material.slider.Slider android:id="@+id/sliderLutInt"
+        android:layout_width="match_parent" android:layout_height="36dp"
+        android:layout_marginStart="10dp" android:layout_marginEnd="10dp"
+        app:trackHeight="2dp" app:thumbRadius="7dp"
+        app:thumbColor="#E8FF47" app:trackColorActive="#E8FF47" app:trackColorInactive="#2E2E2E"
+        app:haloColor="#33E8FF47"/>
+
+    <!-- ── Exposure ── -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="2dp">
+        <TextView android:id="@+id/tvLabelExposure" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="@string/adj_exposure" android:textColor="#888888" android:textSize="10sp"/>
+        <TextView android:id="@+id/tvValExposure" android:layout_width="48dp"
+            android:layout_height="wrap_content" android:textColor="#E8FF47"
+            android:textSize="10sp" android:gravity="end" android:text="+0.00"/>
+    </LinearLayout>
+    <com.google.android.material.slider.Slider android:id="@+id/sliderExposure"
+        android:layout_width="match_parent" android:layout_height="36dp"
+        android:layout_marginStart="10dp" android:layout_marginEnd="10dp"
+        app:trackHeight="2dp" app:thumbRadius="7dp"
+        app:thumbColor="#E8FF47" app:trackColorActive="#E8FF47" app:trackColorInactive="#2E2E2E"
+        app:haloColor="#33E8FF47"/>
+
+    <!-- ── Temperature ── -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="2dp">
+        <TextView android:id="@+id/tvLabelTemp" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="@string/adj_temperature" android:textColor="#888888" android:textSize="10sp"/>
+        <TextView android:id="@+id/tvValTemp" android:layout_width="48dp"
+            android:layout_height="wrap_content" android:textColor="#E8FF47"
+            android:textSize="10sp" android:gravity="end" android:text="+0.00"/>
+    </LinearLayout>
+    <com.google.android.material.slider.Slider android:id="@+id/sliderTemp"
+        android:layout_width="match_parent" android:layout_height="36dp"
+        android:layout_marginStart="10dp" android:layout_marginEnd="10dp"
+        app:trackHeight="2dp" app:thumbRadius="7dp"
+        app:thumbColor="#E8FF47" app:trackColorActive="#E8FF47" app:trackColorInactive="#2E2E2E"
+        app:haloColor="#33E8FF47"/>
+
+    <!-- ── Brightness ── -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="2dp">
+        <TextView android:id="@+id/tvLabelBrightness" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="@string/adj_brightness" android:textColor="#888888" android:textSize="10sp"/>
+        <TextView android:id="@+id/tvValBrightness" android:layout_width="48dp"
+            android:layout_height="wrap_content" android:textColor="#E8FF47"
+            android:textSize="10sp" android:gravity="end" android:text="+0.00"/>
+    </LinearLayout>
+    <com.google.android.material.slider.Slider android:id="@+id/sliderBrightness"
+        android:layout_width="match_parent" android:layout_height="36dp"
+        android:layout_marginStart="10dp" android:layout_marginEnd="10dp"
+        app:trackHeight="2dp" app:thumbRadius="7dp"
+        app:thumbColor="#E8FF47" app:trackColorActive="#E8FF47" app:trackColorInactive="#2E2E2E"
+        app:haloColor="#33E8FF47"/>
+
+    <!-- ── Saturation ── -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="2dp">
+        <TextView android:id="@+id/tvLabelSaturation" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="@string/adj_saturation" android:textColor="#888888" android:textSize="10sp"/>
+        <TextView android:id="@+id/tvValSaturation" android:layout_width="48dp"
+            android:layout_height="wrap_content" android:textColor="#E8FF47"
+            android:textSize="10sp" android:gravity="end" android:text="+0.00"/>
+    </LinearLayout>
+    <com.google.android.material.slider.Slider android:id="@+id/sliderSaturation"
+        android:layout_width="match_parent" android:layout_height="36dp"
+        android:layout_marginStart="10dp" android:layout_marginEnd="10dp"
+        app:trackHeight="2dp" app:thumbRadius="7dp"
+        app:thumbColor="#E8FF47" app:trackColorActive="#E8FF47" app:trackColorInactive="#2E2E2E"
+        app:haloColor="#33E8FF47"/>
+
+    <!-- ── Contrast ── -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="2dp">
+        <TextView android:id="@+id/tvLabelContrast" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="@string/adj_contrast" android:textColor="#888888" android:textSize="10sp"/>
+        <TextView android:id="@+id/tvValContrast" android:layout_width="48dp"
+            android:layout_height="wrap_content" android:textColor="#E8FF47"
+            android:textSize="10sp" android:gravity="end" android:text="+0.00"/>
+    </LinearLayout>
+    <com.google.android.material.slider.Slider android:id="@+id/sliderContrast"
+        android:layout_width="match_parent" android:layout_height="36dp"
+        android:layout_marginStart="10dp" android:layout_marginEnd="10dp"
+        app:trackHeight="2dp" app:thumbRadius="7dp"
+        app:thumbColor="#E8FF47" app:trackColorActive="#E8FF47" app:trackColorInactive="#2E2E2E"
+        app:haloColor="#33E8FF47"/>
+
+    <!-- ── Grain ── -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="2dp">
+        <TextView android:id="@+id/tvLabelGrain" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="@string/adj_grain" android:textColor="#888888" android:textSize="10sp"/>
+        <TextView android:id="@+id/tvValGrain" android:layout_width="48dp"
+            android:layout_height="wrap_content" android:textColor="#E8FF47"
+            android:textSize="10sp" android:gravity="end" android:text="+0.00"/>
+    </LinearLayout>
+    <com.google.android.material.slider.Slider android:id="@+id/sliderGrain"
+        android:layout_width="match_parent" android:layout_height="36dp"
+        android:layout_marginStart="10dp" android:layout_marginEnd="10dp"
+        app:trackHeight="2dp" app:thumbRadius="7dp"
+        app:thumbColor="#E8FF47" app:trackColorActive="#E8FF47" app:trackColorInactive="#2E2E2E"
+        app:haloColor="#33E8FF47"/>
+
+    <!-- ── Chromatic Aberration ── -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="2dp">
+        <TextView android:id="@+id/tvLabelChromatic" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="@string/adj_chromatic" android:textColor="#888888" android:textSize="10sp"/>
+        <TextView android:id="@+id/tvValChromatic" android:layout_width="48dp"
+            android:layout_height="wrap_content" android:textColor="#E8FF47"
+            android:textSize="10sp" android:gravity="end" android:text="+0.00"/>
+    </LinearLayout>
+    <com.google.android.material.slider.Slider android:id="@+id/sliderChromatic"
+        android:layout_width="match_parent" android:layout_height="36dp"
+        android:layout_marginStart="10dp" android:layout_marginEnd="10dp"
+        app:trackHeight="2dp" app:thumbRadius="7dp"
+        app:thumbColor="#E8FF47" app:trackColorActive="#E8FF47" app:trackColorInactive="#2E2E2E"
+        app:haloColor="#33E8FF47"/>
+
+</LinearLayout>

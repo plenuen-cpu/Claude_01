@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LutCam" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#E8FF47</item>
+        <item name="colorPrimaryVariant">#B8CF00</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="android:windowBackground">#0C0C0C</item>
+        <item name="android:statusBarColor">#0C0C0C</item>
+        <item name="android:navigationBarColor">#141414</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="BottomSheetStyle" parent="Theme.MaterialComponents.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/SheetWidget</item>
+    </style>
+    <style name="SheetWidget" parent="Widget.MaterialComponents.BottomSheet">
+        <item name="backgroundTint">#181818</item>
+        <item name="shapeAppearance">@style/SheetShape</item>
+    </style>
+    <style name="SheetShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">14dp</item>
+        <item name="cornerSizeTopRight">14dp</item>
+    </style>
+</resources>

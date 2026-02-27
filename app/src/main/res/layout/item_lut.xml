@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="62dp"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="3dp"
+    android:background="@drawable/bg_lut_item">
+
+    <View
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:background="#1E1E1E"/>
+
+    <TextView
+        android:id="@+id/tvLutName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:textColor="@color/sel_lut_name"
+        android:textSize="7.5sp"
+        android:gravity="center"
+        android:maxLines="2"
+        android:ellipsize="end"/>
+
+    <TextView
+        android:id="@+id/tvBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CUBE"
+        android:textColor="#FFFFFF"
+        android:textSize="5.5sp"
+        android:background="#CC4757"
+        android:paddingStart="3dp"
+        android:paddingEnd="3dp"
+        android:visibility="gone"/>
+
+</LinearLayout>
