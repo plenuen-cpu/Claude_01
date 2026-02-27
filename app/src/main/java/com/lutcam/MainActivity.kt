@@ -280,7 +280,7 @@ class MainActivity : AppCompatActivity() {
             slider.addOnChangeListener { _, value, _ ->
                 params = def.set(params, value)
                 valTv.text = fmtVal(value)
-                b.glView.queueEvent { renderer.setParams(params); b.glView.requestRender() }
+                b.glView.queueEvent { renderer.applyParams(params); b.glView.requestRender() }
             }
         }
 
@@ -291,7 +291,7 @@ class MainActivity : AppCompatActivity() {
                 s.value = def.get(params).coerceIn(def.min, def.max)
                 v.findViewById<TextView>(def.valId).text = fmtVal(s.value)
             }
-            b.glView.queueEvent { renderer.setParams(params); b.glView.requestRender() }
+            b.glView.queueEvent { renderer.applyParams(params); b.glView.requestRender() }
         }
 
         sheet.show()
